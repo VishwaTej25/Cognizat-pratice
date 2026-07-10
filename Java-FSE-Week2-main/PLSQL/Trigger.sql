@@ -1,0 +1,6 @@
+CREATE OR REPLACE TRIGGER sample_trigger
+BEFORE INSERT ON employees
+BEGIN
+ DBMS_OUTPUT.PUT_LINE('Record inserted');
+END;
+/
